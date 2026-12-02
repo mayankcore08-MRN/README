@@ -1,0 +1,312 @@
+/* =========================================================
+   Lenovo Laptop Store - Main Stylesheet (Pure CSS3)
+   Adapted & Customized from W3Schools Static Store Layout
+   Syllabus Concepts: Selectors, Colors, Typography, Box Model,
+   Flexbox, and Simple Responsive Media Queries.
+   ========================================================= */
+
+/* 1. Universal Reset & Box Model */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Body Typography & Colors */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #222222;
+    background-color: #f4f4f4;
+}
+
+/* 3. Header & Common Navigation Bar (Flexbox) */
+header {
+    background-color: #1f1f1f;
+    color: #ffffff;
+    padding: 15px 30px;
+    border-bottom: 4px solid #e2231a; /* Lenovo Red */
+}
+
+.header-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    background-color: #e2231a;
+    color: #ffffff;
+    padding: 6px 14px;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #e2231a;
+    color: #ffffff;
+}
+
+/* 4. Main Content Container */
+main {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+}
+
+/* Headings & Text Spacing */
+h1, h2, h3, h4, h5, h6 {
+    color: #1f1f1f;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: 32px;
+    border-left: 5px solid #e2231a;
+    padding-left: 12px;
+}
+
+h2 {
+    font-size: 24px;
+    margin-top: 25px;
+    color: #e2231a;
+}
+
+p {
+    margin-bottom: 14px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #cccccc;
+    margin: 25px 0;
+}
+
+/* 5. Hero Banner Section */
+.hero {
+    background-color: #2b2b2b;
+    color: #ffffff;
+    padding: 30px;
+    border-radius: 6px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    color: #ffffff;
+    border-left: none;
+    padding-left: 0;
+}
+
+.hero img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-top: 15px;
+    border: 2px solid #e2231a;
+}
+
+/* 6. Buttons & Links */
+.btn {
+    display: inline-block;
+    background-color: #e2231a;
+    color: #ffffff;
+    padding: 10px 18px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: #b81b14;
+}
+
+.bookmark-bar {
+    background-color: #eeeeee;
+    padding: 12px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.bookmark-bar a {
+    color: #e2231a;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+.bookmark-bar a:hover {
+    text-decoration: underline;
+}
+
+/* 7. Flexbox Card Grid (Home & Collection Pages) */
+.card-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.card {
+    flex: 1 1 280px;
+    background-color: #fafafa;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    padding: 16px;
+    text-align: center;
+}
+
+.card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption {
+    font-size: 14px;
+    color: #555555;
+    margin-top: 6px;
+    font-style: italic;
+}
+
+/* 8. Lists Styling */
+main ul,
+main ol {
+    margin-left: 25px;
+    margin-bottom: 16px;
+}
+
+main li {
+    margin-bottom: 6px;
+}
+
+dl {
+    margin-top: 10px;
+}
+
+dt {
+    font-weight: bold;
+    color: #e2231a;
+    margin-top: 10px;
+}
+
+dd {
+    margin-left: 20px;
+    margin-bottom: 8px;
+}
+
+/* 9. Tables Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+caption {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #1f1f1f;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #1f1f1f;
+    color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.category-row {
+    background-color: #ffe6e6;
+    font-weight: bold;
+    color: #b81b14;
+    text-align: center;
+}
+
+/* 10. Highlight & Info Boxes */
+.offer-box {
+    background-color: #fff5f5;
+    border-left: 5px solid #e2231a;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+/* 11. Footer */
+footer {
+    background-color: #1f1f1f;
+    color: #cccccc;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer a {
+    color: #ff6b6b;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* 12. Simple Responsive Adjustment for Mobile Screens */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    main {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}
